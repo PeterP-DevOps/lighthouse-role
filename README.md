@@ -21,6 +21,7 @@ Ansible role for installing and configuring Lighthouse with nginx.
 - hosts: lighthouse
   roles:
     - lighthouse-role
+```
 
 ## Author
 
