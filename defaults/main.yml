@@ -1,0 +1,4 @@
+---
+lighthouse_nginx_port: 80
+lighthouse_dir: /opt/lighthouse
+lighthouse_repo: https://github.com/VKCOM/lighthouse.git
